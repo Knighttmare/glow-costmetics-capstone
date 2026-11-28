@@ -17,6 +17,7 @@ Customers in Benin City and across Nigeria can browse products, check nationwide
 - Responsive green-and-white static website using `index.html`, `styles.css`, and vanilla `script.js`.
 - Four brand images in `images/` (hero and three categories); image-generation prompts recorded in `PROMPTS.md`.
 - Interactive nationwide delivery checker for Benin City and other Nigerian cities.
+- Seven approved FAQs cover authenticity, skin-concern escalation, bleaching creams, opening hours, ordering, shop location, and nationwide delivery.
 - Separate Quick Enquire and Order actions on product cards; Order in the navigation/hero and Track Order as the hero's fourth action.
 - Product-card Quick Enquire opens a product details view with name/category, availability, summary, usage steps, and an optional Order action. Hero/navbar Quick Enquire retains the general contact form.
 - Order modal supports multiple catalog items with quantities, skin type, and required delivery details.
@@ -28,7 +29,7 @@ Customers in Benin City and across Nigeria can browse products, check nationwide
 
 ## 4. Data & Integration
 
-The live assistant loads Botpress Webchat CSS/JS, fetches the configured bot's webchat config, and mounts it in bubble mode. Its knowledge and behavior must cover product authenticity, skin-concern escalation, bleaching-cream policy, nationwide delivery, ordering, and store information while following the Never Rule. Product-card Quick Enquire views show product/category, stock status, summary, and usage steps without contact fields. The general Quick Enquire form collects enquiry type, skin type, name, city, and an optional note. Orders contain tracking code, timestamp, item IDs/names/quantities, skin type, full name, phone, city/state, delivery address, optional delivery notes, and status (`New`, `Confirmed`, `Dispatched`, or `Delivered`). Empty notes are sent as `None`. Orders and stock state persist in browser `localStorage`; orders can be looked up by tracking code and may be POSTed as JSON to `ENQUIRY_FORM_URL` when configured. Placing an order or sending a general enquiry opens a prefilled WhatsApp message to `+234 906 698 5431`. Admin search/status filters and item stock toggles are PIN-gated at the UI level; staff can mark QA orders as test entries and clear only those. The data can also feed the planned group n8n workflow for `HOT`, `WARM`, or `CHECK` routing and Google Sheets, Gmail, and Telegram connections.
+The live assistant loads Botpress Webchat CSS/JS, fetches the configured bot's webchat config, and mounts it in bubble mode. Its knowledge and behavior must cover product authenticity, skin-concern escalation, bleaching-cream policy, nationwide delivery, ordering, shop location, and opening hours while following the Never Rule. Store hours are Monday–Saturday, 9:00 AM–6:00 PM, and Sunday by appointment only. Product-card Quick Enquire views show product/category, stock status, summary, and usage steps without contact fields. The general Quick Enquire form collects enquiry type, skin type, name, city, and an optional note. Orders contain tracking code, timestamp, item IDs/names/quantities, skin type, full name, phone, city/state, delivery address, optional delivery notes, and status (`New`, `Confirmed`, `Dispatched`, or `Delivered`). Empty notes are sent as `None`. Orders and stock state persist in browser `localStorage`; orders can be looked up by tracking code and may be POSTed as JSON to `ENQUIRY_FORM_URL` when configured. Placing an order or sending a general enquiry opens a prefilled WhatsApp message to `+234 906 698 5431`. Admin search/status filters and item stock toggles are PIN-gated at the UI level; staff can mark QA orders as test entries and clear only those. The data can also feed the planned group n8n workflow for `HOT`, `WARM`, or `CHECK` routing and Google Sheets, Gmail, and Telegram connections.
 
 The PIN is a lightweight client-side gate suitable for a static capstone demo; it is not server-side authentication.
 
@@ -36,6 +37,7 @@ The PIN is a lightweight client-side gate suitable for a static capstone demo; i
 
 - The page loads cleanly on mobile and desktop with all four images visible.
 - The delivery checker returns the expected confirmation for Benin City and other Nigerian cities.
+- FAQ #4 and the Store Info section show Monday–Saturday, 9:00 AM–6:00 PM, and Sunday by appointment only; FAQs #6 and #7 show the shop address and nationwide delivery.
 - Hero offers Quick Enquire, Order, Explore categories, and Track Order. Product cards offer Quick Enquire and Order.
 - Product-card Quick Enquire shows the item's name, category, stock status, summary, and usage steps, with an optional Order action.
 - Hero/navbar Quick Enquire still submits general questions to WhatsApp; the team note is optional.
